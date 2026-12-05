@@ -1,0 +1,88 @@
+{
+  "plugins": [
+    {
+      "name": "BLEspm iCloud Spoof",
+      "description": "BLE spoofing tool",
+      "author": "lkmn388",
+      "version": "1.0",
+      "download_url": "https://raw.githubusercontent.com/lkmn388-ai/Sound/main/BLEspm_icloud_spoof.dolphyplugin"
+    },
+    {
+      "name": "Wi-Fi Stresser",
+      "description": "Wi-Fi network stress testing tool",
+      "author": "lkmn388",
+      "version": "1.0",
+      "download_url": "https://raw.githubusercontent.com/lkmn388-ai/Sound/main/Wi-Fi_Stresser.dolphyplugin"
+    },
+    {
+      "name": "WiFi Stresser",
+      "description": "Wi-Fi network stress testing tool (no hyphen)",
+      "author": "lkmn388",
+      "version": "1.0",
+      "download_url": "https://raw.githubusercontent.com/lkmn388-ai/Sound/main/WiFi_Stresser.dolphyplugin"
+    },
+    {
+      "name": "BLE Spam Off",
+      "description": "Disable BLE spam",
+      "author": "lkmn388",
+      "version": "1.0",
+      "download_url": "https://raw.githubusercontent.com/lkmn388-ai/Sound/main/ble_spam_off.dolphyplugin"
+    },
+    {
+      "name": "Dolphy ES",
+      "description": "Dolphy ES plugin",
+      "author": "lkmn388",
+      "version": "1.0",
+      "download_url": "https://raw.githubusercontent.com/lkmn388-ai/Sound/main/dolphy_es.dolphyplugin"
+    },
+    {
+      "name": "Fast WiFi Bruteforce",
+      "description": "Fast Wi-Fi password bruteforce testing",
+      "author": "lkmn388",
+      "version": "10.5.0",
+      "download_url": "https://raw.githubusercontent.com/lkmn388-ai/Sound/main/fast_wifi_bruteforce_10.5.0.dolphyplugin"
+    },
+    {
+      "name": "Glass Bar Liquid",
+      "description": "Glass Bar Liquid plugin",
+      "author": "lkmn388",
+      "version": "21.5",
+      "download_url": "https://raw.githubusercontent.com/lkmn388-ai/Sound/main/glass_bar_liquid_21.5.dolphyplugin"
+    },
+    {
+      "name": "Metal Detector",
+      "description": "Metal detector tool",
+      "author": "lkmn388",
+      "version": "1.0",
+      "download_url": "https://raw.githubusercontent.com/lkmn388-ai/Sound/main/metal_detector%40DobryyPIRATIK.dolphyplugin"
+    },
+    {
+      "name": "Module Checker",
+      "description": "Check system modules",
+      "author": "lkmn388",
+      "version": "1.0",
+      "download_url": "https://raw.githubusercontent.com/lkmn388-ai/Sound/main/module_checker.dolphyplugin"
+    },
+    {
+      "name": "Morse Code",
+      "description": "Morse code translator",
+      "author": "lkmn388",
+      "version": "1.0",
+      "download_url": "https://raw.githubusercontent.com/lkmn388-ai/Sound/main/morse_code.dolphyplugin"
+    },
+    {
+      "name": "USB C IR Backend",
+      "description": "USB-C Infrared backend",
+      "author": "lkmn388",
+      "version": "1.0",
+      "download_url": "https://raw.githubusercontent.com/lkmn388-ai/Sound/main/usb_c_ir_backend.dolphyplugin"
+    },
+    {
+      "name": "USB C IR Combo",
+      "description": "USB-C Infrared combo tool",
+      "author": "lkmn388",
+      "version": "1.0",
+      "download_url": "https://raw.githubusercontent.com/lkmn388-ai/Sound/main/usb_c_ir_combo.dolphyplugin"
+    }
+  ]
+}
